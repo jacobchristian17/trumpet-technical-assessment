@@ -4,15 +4,15 @@ A Next.js 14 application for managing independent text widgets with backend pers
 
 ## Features
 
-- ✅ Add and remove text widgets dynamically
-- ✅ Each widget maintains independent text state
-- ✅ Backend persistence via Next.js API routes with in-memory storage
-- ✅ Widget state persists across page refreshes (until server restart)
-- ✅ Support for large text strings (1000+ characters)
-- ✅ Auto-save on blur and manual save button
-- ✅ Clean, modern UI with responsive design
-- ✅ Full TypeScript support
-- ✅ Docker support
+- Add and remove text widgets dynamically
+- Each widget maintains independent text state
+- Backend persistence via Next.js API routes with in-memory storage
+- Widget state persists across page refreshes (until server restart)
+- Support for large text strings (1000+ characters)
+- Auto-save on blur and manual save button
+- Clean, modern UI with responsive design
+- Full TypeScript support
+- Docker support
 
 
 ## Architecture
