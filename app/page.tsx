@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import TextWidget from "./components/TextWidget";
 
 interface Widget {
   id: string;
@@ -132,7 +133,7 @@ export default function Home() {
       ) : (
         <div>
           {widgets.map(widget => (
-            <div id="text-widget"></div>
+            <TextWidget widget={widget}/>
           ))}
         </div>
       )}
