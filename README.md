@@ -1,4 +1,4 @@
-# Trumpet Technical Assesment - Text Widgets Manager
+# Trumpet Technical Assessment - Text Widgets Manager
 
 A Next.js 14 application for managing independent text widgets with backend persistence. Built with TypeScript and the App Router.
 
@@ -72,8 +72,8 @@ npm start            # Start production server
 npm run lint         # Run ESLint
 
 # Docker
-docker build -t trumpet-assesment .
-docker run -p 3000:3000 trumpet-assesment
+docker build -t trumpet-assessment .
+docker run -p 3000:3000 trumpet-assessment
 ```
 
 ## Usage
@@ -90,7 +90,7 @@ docker run -p 3000:3000 trumpet-assesment
 **Decision:** Use a module-scoped object for storage instead of a database.
 
 **Pros:**
-- Simple implementation for the assesment scope
+- Simple implementation for the assessment scope
 - No external dependencies
 - Fast read/write operations
 - Supports persistence across requests
@@ -100,7 +100,7 @@ docker run -p 3000:3000 trumpet-assesment
 - Not suitable for production
 - No multi-instance support
 
-**Rationale:** This is for technical assesment for simplicity and demonstration of skillls
+**Rationale:** This is for technical assessment for simplicity and demonstration of skillls
 
 ### 2. TypeScript
 **Decision:** Use TypeScript instead of JavaScript.
@@ -176,7 +176,7 @@ Deletes a widget.
 
 ## Known Limitations
 
-1. **Data Persistence:** Data is lost when the server restarts (intentional for this assesment)
+1. **Data Persistence:** Data is lost when the server restarts (intentional for this assessment)
 2. **No Authentication:** No user accounts or authentication system
 3. **Single Server:** In-memory storage doesn't work with multiple server instances
 4. **No Real-time Updates:** Changes from one client don't automatically appear in another
@@ -216,9 +216,9 @@ The `output: 'standalone'` option in `next.config.js` enables Next.js to create 
 ## Author
 
 **Jacob Guanzing**
-Technical Assesment Submission for Trumpet
+Technical Assessment Submission for Trumpet
 November 2025
 
 ## License
 
-This project is created for evaluation purposes as part of Trumpet's technical assesment.
+This project is created for evaluation purposes as part of Trumpet's technical assessment.
