@@ -54,6 +54,43 @@ export default function Home() {
     }
   };
 
+    const saveWidget = async (id: string, text: string) => {
+    try {
+      const response = await fetch(`/api/widgets/${id}`, {
+        method: 'PUT',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({ text }),
+      });
+
+      if (!response.ok) {
+        throw new Error('Failed to save widget');
+      }
+
+      const updatedWidget = await response.json();
+      setWidgets(widgets.map(w => w.id === id ? updatedWidget : w));
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Failed to save widget');
+    }
+  };
+
+  const deleteWidget = async (id: string) => {
+    try {
+      const response = await fetch(`/api/widgets/${id}`, {
+        method: 'DELETE',
+      });
+
+      if (!response.ok) {
+        throw new Error('Failed to delete widget');
+      }
+
+      setWidgets(widgets.filter(w => w.id !== id));
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Failed to delete widget');
+    }
+  };
+
   useEffect(()=>console.log(widgets),[widgets])
 
   return (
@@ -133,7 +170,12 @@ export default function Home() {
       ) : (
         <div>
           {widgets.map(widget => (
-            <TextWidget widget={widget}/>
+            <TextWidget
+              key={widget.id}
+              widget={widget}
+              onSave={saveWidget}
+              onDelete={deleteWidget}
+            />
           ))}
         </div>
       )}
